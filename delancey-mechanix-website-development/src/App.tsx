@@ -388,7 +388,7 @@ export default function App() {
 
           <motion.div variants={fadeUp} className="mt-14 grid gap-0 border-y border-[#211915]/18 md:grid-cols-3 md:divide-x md:divide-[#211915]/18">
             <a
-              href="mailto:service@delanceymechanix.ca?subject=Service%20request%20for%20Delancey%20Mechanix"
+              href="mailto:delanceyneal@gmail.com?subject=Service%20request%20for%20Delancey%20Mechanix"
               className="group py-8 md:px-8 md:first:pl-0"
             >
               <span className="text-sm font-bold uppercase tracking-[0.22em] text-[#9a5d25]">Email</span>
