@@ -61,7 +61,7 @@ const rates = [
 const policySections = [
   {
     title: "Customer service contact details",
-    text: "Delancey Mechanix is based in Yarmouth NS and the surrounding area. Customer service is available by email at service@delanceymechanix.ca and by online message through @DelanceyMechanix social profiles once those profiles are active. This read-only website does not collect payments or accept orders directly.",
+    text: "Delancey Mechanix is based in Yarmouth NS and the surrounding area. Customer service is available by email at delanceyneal@gmail.com and by online message through @DelanceyMechanix social profiles once those profiles are active. This read-only website does not collect payments or accept orders directly.",
   },
   {
     title: "Return policy and process",
@@ -165,7 +165,7 @@ export default function App() {
               </motion.p>
               <motion.div variants={fadeUp} className="mt-9 flex flex-col gap-3 sm:flex-row">
                 <a
-                  href="mailto:service@delanceymechanix.ca?subject=Project%20request%20for%20Delancey%20Mechanix"
+                  href="mailto:delanceyneal@gmail.com?subject=Project%20request%20for%20Delancey%20Mechanix"
                   className="inline-flex items-center justify-center bg-[#f6a94b] px-6 py-4 text-sm font-bold uppercase tracking-[0.18em] text-[#211915] transition hover:bg-white focus:outline-none focus:ring-2 focus:ring-[#f6a94b] focus:ring-offset-2 focus:ring-offset-[#211915]"
                 >
                   Request availability
